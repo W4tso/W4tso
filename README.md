@@ -14,6 +14,7 @@
 
 <a href="https://steamcommunity.com/profiles/76561199208375642/"><img src="https://img.shields.io/badge/STEAM-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
 <a href="https://guns.lol/watso"><img src="https://img.shields.io/badge/GUNS.LOL-23104f?style=for-the-badge" alt="guns.lol"></a>
+<img src="https://img.shields.io/badge/watso__0-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord : watso_0">
 
 <br><br>
 
@@ -38,15 +39,6 @@
 <a href="https://open.spotify.com/user/31uzhu2wcjphjo7qx2mzyq7redyu">
   <img src="https://img.shields.io/badge/MON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Mon Spotify">
 </a>
-
-</div>
-
----
-## 💬 Mon Discord
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DISCORD-watso__0-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord : watso_0">
 
 </div>
 
