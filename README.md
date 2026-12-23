@@ -32,9 +32,6 @@
 
 ---
 
-<div align="center">
-  <img src="dessin.png" width="304" alt="Mes dessins">
-</div>
-```
+
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d9&height=100&section=footer" width="100%" alt="">
