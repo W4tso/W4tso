@@ -7,13 +7,16 @@
 <h1>。Ватцоツ ✾</h1>
 <p>🇫🇷 France · <em>Кошечки хорошие</em></p>
 
-<img src="https://img.shields.io/badge/NIVEAU-27-c6402e?style=for-the-badge&logo=steam" alt="Niveau 27">
+<a href="https://steamcommunity.com/profiles/76561199208375642/">
+  <img src="https://img.shields.io/badge/VOIR_MON_PROFIL_STEAM-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Voir mon profil Steam">
+</a>
+
+<br><br>
+
+<img src="https://img.shields.io/badge/NIVEAU-27-c6402e?style=for-the-badge" alt="Niveau 27">
 <img src="https://img.shields.io/badge/SUCC%C3%88S-4764-171a21?style=for-the-badge" alt="4764 succès">
 <img src="https://img.shields.io/badge/JEUX-72-171a21?style=for-the-badge" alt="72 jeux">
 <img src="https://img.shields.io/badge/BADGES-20-171a21?style=for-the-badge" alt="20 badges">
-
-<h3>Vitrine des succès</h3>
-<p>🟪 <b>W · A · T · S · O</b> 🟪 🖤 🐈‍⬛</p>
 
 </div>
 
@@ -39,14 +42,7 @@
 
 ---
 
-## 🏆 STEAM BADGES & COLLECTIONS
-
-- 🏅 Featured badge: Curious Kitten
-- ✨ 20 badges collected
-- 🎮 72 games in my library
-
-[View my Steam profile](https://steamcommunity.com/profiles/76561199208375642/)
-
----
-
 ## 📸 MY STEAM SCREENSHOTS
+
+<!-- STEAM-GALLERY:START -->
+<!-- STEAM-GALLERY:END -->
