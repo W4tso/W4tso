@@ -24,14 +24,21 @@
 
 ---
 
-## 🎮 RECENTLY PLAYED
+## 💖 MES JEUX FAVORIS
 
-![Counter-Strike 2](https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg)
-![Rainbow Six Siege](https://cdn.cloudflare.steamstatic.com/steam/apps/359550/header.jpg)
-![Metro Exodus](https://cdn.cloudflare.steamstatic.com/steam/apps/412020/header.jpg)
+<div align="center">
+
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" width="380" alt="Stray">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg" width="380" alt="The Last of Us Part I">
+
+</div>
 
 ---
 
+<div align="center">
 
+<img src="dessin.png" width="304" alt="Mes dessins">
+
+</div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d9&height=100&section=footer" width="100%" alt="">
