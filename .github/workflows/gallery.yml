@@ -17,7 +17,59 @@ jobs:
         with:
           python-version: "3.12"
       - run: pip install requests beautifulsoup4
-      - run: python gallery.py
+      - run: |
+          python - <<'EOF'
+          import html, re, time
+          from pathlib import Path
+          import requests
+          from bs4 import BeautifulSoup
+
+          URL = "https://steamcommunity.com/profiles/76561199208375642/screenshots/"
+          START = "<!-- STEAM-GALLERY:START -->"
+          END = "<!-- STEAM-GALLERY:END -->"
+
+          session = requests.Session()
+          session.headers["User-Agent"] = "Mozilla/5.0"
+
+          def soup(url, **params):
+              r = session.get(url, params=params, timeout=30)
+              r.raise_for_status()
+              return BeautifulSoup(r.text, "html.parser")
+
+          shots, seen = [], set()
+          for page in range(1, 101):
+              found = 0
+              for a in soup(URL, p=page, view="grid").select('a[href*="sharedfiles/filedetails"]'):
+                  m = re.search(r"[?&]id=(\d+)", a.get("href", ""))
+                  if not m or m[1] in seen:
+                      continue
+                  seen.add(m[1])
+                  found += 1
+                  link = "https://steamcommunity.com/sharedfiles/filedetails/?id=" + m[1]
+                  meta = soup(link).find("meta", property="og:image")
+                  if meta:
+                      shots.append((link, meta["content"]))
+                  time.sleep(0.5)
+              print("Page", page, ":", found)
+              if not found:
+                  break
+
+          print("Total :", len(shots))
+          if not shots:
+              raise SystemExit("Aucune capture trouvée")
+
+          cells = [f'<td><a href="{l}"><img src="{html.escape(i)}" width="260"></a></td>' for l, i in shots]
+          rows = "\n".join("<tr>" + "".join(cells[i:i+3]) + "</tr>" for i in range(0, len(cells), 3))
+          block = f"{START}\n<table>\n{rows}\n</table>\n{END}"
+
+          readme = Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+          if START in text and END in text:
+              text = text.split(START)[0] + block + text.split(END, 1)[1]
+          else:
+              text += "\n\n" + block + "\n"
+          readme.write_text(text, encoding="utf-8")
+          EOF
       - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
