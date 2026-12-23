@@ -24,34 +24,6 @@
 
 ---
 
-## 🐴 PONY TOWN
-
-<div align="center">
-
-**Coucou ! Ici Watso 🌸**
-
-🇫🇷 Je parle français
-
-
-<a href="https://discord.gg/ggksuJ3SBG">
-  <img src="https://img.shields.io/badge/DISCORD-PONY_TOWN_FR-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Serveur Discord Pony Town FR">
-</a>
-
-</div>
-
----
-
-## 👤 ABOUT ME
-
-- 💜 Level 27 on Steam
-- 🏅 20 Steam badges
-- 🎯 72 games
-- 👥 57 friends
-- 📸 33 screenshots
-- ⭐ 7 reviews
-
----
-
 ## 🎮 RECENTLY PLAYED
 
 ![Counter-Strike 2](https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg)
