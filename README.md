@@ -42,6 +42,15 @@
 </div>
 
 ---
+## 💬 Mon Discord
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/DISCORD-watso__0-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord : watso_0">
+
+</div>
+
+---
 
 ## 💖 Jeu favori
 
