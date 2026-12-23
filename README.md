@@ -1,22 +1,41 @@
 <div align="center">
 
-<a href="https://steamcommunity.com/profiles/76561199208375642/">
-  <img src="https://avatars.fastly.steamstatic.com/f84903da1b4dc3520d9bfcc182f7b7885a31d8df_full.jpg" width="184" alt="Ma photo Steam">
-</a>
-
-<h1>。Ватцоツ ✾</h1>
-<p>🇫🇷 France · <em>Кошечки хорошие</em></p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d9&height=180&section=header&text=Watso&fontColor=ffffff&fontSize=52" width="100%" alt="Watso">
 
 <a href="https://steamcommunity.com/profiles/76561199208375642/">
-  <img src="https://img.shields.io/badge/VOIR_MON_PROFIL_STEAM-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Voir mon profil Steam">
+  <img src="https://avatars.fastly.steamstatic.com/f84903da1b4dc3520d9bfcc182f7b7885a31d8df_full.jpg" width="160" alt="Ma photo Steam">
 </a>
+
+<br>
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FF8FC7&center=true&vCenter=true&width=500&lines=%D0%9A%D0%BE%D1%88%D0%B5%D1%87%D0%BA%D0%B8+%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B5;Bienvenue+sur+mon+profil" alt="Кошечки хорошие">
+
+<br>
+
+<img src="https://images.steamusercontent.com/ugc/16376773921219349635/BEB35AC2E0E59B145A9C62816CBC76854705297B/" width="498" alt="Mon GIF">
 
 <br><br>
 
-<img src="https://img.shields.io/badge/NIVEAU-27-c6402e?style=for-the-badge" alt="Niveau 27">
-<img src="https://img.shields.io/badge/SUCC%C3%88S-4764-171a21?style=for-the-badge" alt="4764 succès">
-<img src="https://img.shields.io/badge/JEUX-72-171a21?style=for-the-badge" alt="72 jeux">
-<img src="https://img.shields.io/badge/BADGES-20-171a21?style=for-the-badge" alt="20 badges">
+<a href="https://steamcommunity.com/profiles/76561199208375642/">
+  <img src="https://img.shields.io/badge/MON_PROFIL_STEAM-ff8fc7?style=for-the-badge&logo=steam&logoColor=white" alt="Mon profil Steam">
+</a>
+
+</div>
+
+---
+
+## 🐴 PONY TOWN
+
+<div align="center">
+
+**Coucou ! Ici Watso 🌸**
+
+🇫🇷 Je parle français
+
+
+<a href="https://discord.gg/ggksuJ3SBG">
+  <img src="https://img.shields.io/badge/DISCORD-PONY_TOWN_FR-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Serveur Discord Pony Town FR">
+</a>
 
 </div>
 
@@ -24,7 +43,6 @@
 
 ## 👤 ABOUT ME
 
-- 🎮 Steam player
 - 💜 Level 27 on Steam
 - 🏅 20 Steam badges
 - 🎯 72 games
@@ -46,3 +64,5 @@
 
 <!-- STEAM-GALLERY:START -->
 <!-- STEAM-GALLERY:END -->
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=ffb6d9&height=100&section=footer" width="100%" alt="">
