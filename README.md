@@ -24,25 +24,6 @@
 
 ---
 
-## 🎧 Ma musique
-
-<div align="center">
-
-▁▂▅▇▅▂▁▃▆▇▆▃▁▂▅▇▅▂▁
-
-<br>
-
-<a href="https://music.youtube.com/@watso_0">
-  <img src="https://img.shields.io/badge/MA_CHA%C3%8ENE-YouTube_Music-ff8fc7?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Ma chaîne YouTube Music">
-</a>
-
-<a href="https://open.spotify.com/user/31uzhu2wcjphjo7qx2mzyq7redyu">
-  <img src="https://img.shields.io/badge/MON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Mon Spotify">
-</a>
-
-</div>
-
----
 
 ## 💖 Jeu favori
 
