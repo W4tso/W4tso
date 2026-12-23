@@ -1,25 +1,29 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:23104f,100:7a00b3&height=160&section=header" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:23104f,100:ff8fc7&height=200&section=header&text=Wats%C3%B8%20%E3%83%84&fontColor=ffffff&fontSize=52" width="100%" alt="Watsø ツ">
 
-<a href="https://guns.lol/watso">
-  <img src="carte.png" width="640" alt="watso, meow, France">
+<a href="https://steamcommunity.com/profiles/76561199208375642/">
+  <img src="https://avatars.fastly.steamstatic.com/f84903da1b4dc3520d9bfcc182f7b7885a31d8df_full.jpg" width="150" alt="Ma photo Steam">
 </a>
-
-<br><br>
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=A020F0&center=true&vCenter=true&width=500&lines=meow;%D0%9A%D0%BE%D1%88%D0%B5%D1%87%D0%BA%D0%B8+%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B5" alt="meow">
 
 <br>
 
-<a href="https://steamcommunity.com/profiles/76561199208375642/"><img src="https://img.shields.io/badge/STEAM-23104f?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
-<a href="https://guns.lol/watso"><img src="https://img.shields.io/badge/GUNS.LOL-7a00b3?style=for-the-badge" alt="guns.lol"></a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=24&pause=1000&color=FF8FC7&center=true&vCenter=true&width=500&lines=%D0%9A%D0%BE%D1%88%D0%B5%D1%87%D0%BA%D0%B8+%D1%85%D0%BE%D1%80%D0%BE%D1%88%D0%B8%D0%B5;watso_0" alt="Кошечки хорошие">
+
+<br>
+
+<a href="https://steamcommunity.com/profiles/76561199208375642/"><img src="https://img.shields.io/badge/STEAM-171a21?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
+<a href="https://guns.lol/watso"><img src="https://img.shields.io/badge/GUNS.LOL-23104f?style=for-the-badge" alt="guns.lol"></a>
+
+<br><br>
+
+<img src="https://images.steamusercontent.com/ugc/16376773921219349635/BEB35AC2E0E59B145A9C62816CBC76854705297B/" width="498" alt="Mon GIF">
 
 </div>
 
 ---
 
-## 💜 Jeu favori
+## 💖 Jeu favori
 
 <div align="center">
 
@@ -31,7 +35,7 @@
 
 </div>
 
-## 🐾 Jeux que j’aime
+## 🎮 Jeux que j’aime
 
 <div align="center">
 
@@ -42,4 +46,4 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7a00b3,100:23104f&height=100&section=footer" width="100%" alt="">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8fc7,100:23104f&height=100&section=footer" width="100%" alt="">
