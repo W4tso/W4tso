@@ -23,11 +23,27 @@
 
 ---
 
+## ✨ Mon Steam
+
+<div align="center">
+
+| 💜 Niveau | 🏆 Succès | 🎮 Jeux | 🏅 Badges | 📸 Captures |
+|:---:|:---:|:---:|:---:|:---:|
+| **27** | **4 764** | **72** | **20** | **33** |
+
+### 🟪 W · A · T · S · O 🟪 🖤 🐈‍⬛
+
+</div>
+
+---
+
 ## 💖 Jeu favori
 
 <div align="center">
 
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg" width="460" alt="Counter-Strike 2">
+
+<br>
 
 <em>je suis maso</em>
 
@@ -37,17 +53,22 @@
 
 <div align="center">
 
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" width="260" alt="Stray">
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg" width="260" alt="The Last of Us Part I">
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/359550/header.jpg" width="260" alt="Rainbow Six Siege">
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/221100/header.jpg" width="260" alt="DayZ">
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/271590/header.jpg" width="260" alt="GTA V">
-<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1172620/header.jpg" width="260" alt="Sea of Thieves">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" width="400" alt="Stray">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg" width="400" alt="The Last of Us Part I">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/359550/header.jpg" width="400" alt="Rainbow Six Siege">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/221100/header.jpg" width="400" alt="DayZ">
 
-<br>
+</div>
 
-<img src="https://img.shields.io/badge/MINECRAFT-3c8527?style=for-the-badge" alt="Minecraft">
-<img src="https://img.shields.io/badge/VALORANT-ff4655?style=for-the-badge&logo=valorant&logoColor=white" alt="Valorant">
+---
+
+## 🎧 Ma musique
+
+<div align="center">
+
+<a href="https://music.youtube.com/watch?v=Yjpibd8k2YQ"><img src="https://img.shields.io/badge/Mirèle-Скинь_котиков-ff8fc7?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Mirèle, Скинь котиков"></a>
+
+🐱 🐾 🐱 🐾 🐱
 
 </div>
 
