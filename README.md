@@ -30,14 +30,8 @@
 
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1332010/header.jpg" width="380" alt="Stray">
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg" width="380" alt="The Last of Us Part I">
-
-</div>
-
----
-
-<div align="center">
-
-<img src="dessin.png" width="304" alt="Mes dessins">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/359550/header.jpg" width="380" alt="Rainbow Six Siege">
+<img src="https://cdn.cloudflare.steamstatic.com/steam/apps/730/header.jpg" width="380" alt="Counter-Strike 2">
 
 </div>
 
