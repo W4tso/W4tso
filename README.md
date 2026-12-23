@@ -28,7 +28,7 @@
 <div align="center">
 
 <a href="https://music.youtube.com/watch?v=Yjpibd8k2YQ">
-  <img src="https://img.youtube.com/vi/Yjpibd8k2YQ/hqdefault.jpg" width="320" alt="Mirèle, Скинь котиков">
+  <img src="https://img.shields.io/badge/%E2%96%B6_%C3%89COUTER-ff8fc7?style=for-the-badge&logo=youtubemusic&logoColor=white" alt="Écouter">
 </a>
 
 <br>
