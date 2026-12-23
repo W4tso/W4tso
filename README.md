@@ -23,6 +23,26 @@
 
 ---
 
+## 🎧 Ma musique
+
+<div align="center">
+
+<a href="https://music.youtube.com/watch?v=Yjpibd8k2YQ">
+  <img src="https://img.youtube.com/vi/Yjpibd8k2YQ/hqdefault.jpg" width="320" alt="Mirèle, Скинь котиков">
+</a>
+
+<br>
+
+▁▂▅▇▅▂▁▃▆▇▆▃▁▂▅▇▅▂▁
+
+<a href="https://open.spotify.com/user/31uzhu2wcjphjo7qx2mzyq7redyu">
+  <img src="https://img.shields.io/badge/MON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Mon Spotify">
+</a>
+
+</div>
+
+---
+
 ## 💖 Jeu favori
 
 <div align="center">
@@ -43,24 +63,7 @@
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/1888930/header.jpg" width="400" alt="The Last of Us Part I">
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/359550/header.jpg" width="400" alt="Rainbow Six Siege">
 <img src="https://cdn.cloudflare.steamstatic.com/steam/apps/221100/header.jpg" width="400" alt="DayZ">
-## 🎧 Ma musique
 
-<div align="center">
-
-<a href="https://music.youtube.com/watch?v=Yjpibd8k2YQ">
-  <img src="https://img.youtube.com/vi/Yjpibd8k2YQ/hqdefault.jpg" width="320" alt="Mirèle, Скинь котиков">
-</a>
-
-<br><br>
-
-<a href="https://open.spotify.com/user/31uzhu2wcjphjo7qx2mzyq7redyu">
-  <img src="https://img.shields.io/badge/MON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Mon Spotify">
-</a>
-<a href="https://open.spotify.com/user/31uzhu2wcjphjo7qx2mzyq7redyu">
-  <img src="https://img.shields.io/badge/MON_SPOTIFY-1DB954?style=for-the-badge&logo=spotify&logoColor=white" alt="Mon Spotify">
-</a>
-
-</div>
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:ff8fc7,100:23104f&height=100&section=footer" width="100%" alt="">
